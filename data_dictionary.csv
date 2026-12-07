@@ -1,0 +1,18 @@
+table,column,description,unit_or_values,when_the_value_is_known
+customers,customer_id,Customer identifier,text,At 31 Dec 2024
+customers,age,Customer age at 31 Dec 2024,years,At 31 Dec 2024
+customers,region,Region of the customer's address,text,At 31 Dec 2024
+customers,customer_since,Date the customer first held a product,date,At 31 Dec 2024
+customers,employment_status,Employment status,employed / self_employed / retired / other,At 31 Dec 2024
+customers,annual_income_gbp,Stated annual income,£,At 31 Dec 2024
+customers,digital_user,Customer uses online or app banking,True / False,At 31 Dec 2024
+customers,channel_joined,How the customer first joined,branch / online / broker,At 31 Dec 2024
+savings_accounts,account_id,Savings account identifier,text,At 31 Dec 2024
+savings_accounts,customer_id,Customer who holds the account,text,At 31 Dec 2024
+savings_accounts,product_type,Type of savings account,instant_access / notice_90 / fixed_1y,At 31 Dec 2024
+savings_accounts,open_date,Date the account was opened,date,At 31 Dec 2024
+savings_accounts,balance_2024_12_31_gbp,Account balance at 31 Dec 2024,£,At 31 Dec 2024
+savings_accounts,interest_rate_pct,Interest rate paid on the account,% per year,At 31 Dec 2024
+savings_accounts,best_market_rate_pct,Best comparable rate available in the market (one value per product type),% per year,At 31 Dec 2024
+savings_accounts,closed_in_2025,Account closed during 2025 (outcome),True / False,After 31 Dec 2024 (outcome)
+savings_accounts,balance_2025_12_31_gbp,Account balance at 31 Dec 2025 (0 if closed) (outcome),£,After 31 Dec 2024 (outcome)

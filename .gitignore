@@ -1,0 +1,9 @@
+# Files that are not saved to GitHub: Python and chart caches, the environment's own packages and the files used to build pages.
+.venv/
+.mpl/
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+.matplotlib/
+*.tar.gz
